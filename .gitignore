@@ -1,0 +1,15 @@
+# Maven output
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs & Data
+*.log
+data/
+.DS_Store
